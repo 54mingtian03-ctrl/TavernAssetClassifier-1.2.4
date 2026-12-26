@@ -1,0 +1,11 @@
+{
+  "display_name": "ST分类器",
+  "loading_order": 101,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "author": "glo",
+  "version": "1.2.3",
+  "homePage": "",
+  "description": "Classifies SillyTavern UI theme files and provides character bindings plus an HTML theater extractor. Includes gallery preview, OKLCH color-family recognition and smart grouping."
+}
